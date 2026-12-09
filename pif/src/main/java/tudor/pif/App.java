@@ -40,6 +40,7 @@ public class App {
         }
 
         random(sections, "Live4", true, 1, 2, 3, 4, 5, 6, 7);
+        random(sections, "God's values", true, 1, 2, 3, 4, 5, 6, 7);
         random(sections, "Pif", true, 1, 2, 3, 4, 5, 6, 7);
         random(sections, "Weight", true, 1, 2, 3, 4, 5, 6, 7);
 
