@@ -39,30 +39,13 @@ public class App {
             sections.computeIfAbsent(currentSection, _ -> new ArrayList<>()).add(line);
         }
 
-        random(sections, "Live4", true, 1, 2, 3, 4, 5, 6, 7);
         random(sections, "God's values", true, 1, 2, 3, 4, 5, 6, 7);
         random(sections, "Pif", true, 1, 2, 3, 4, 5, 6, 7);
-        random(sections, "Weight", true, 1, 2, 3, 4, 5, 6, 7);
-
-        random(sections, "Work", true,1, 2, 3, 4, 5);
-        random(sections, "Gym", true, 1, 2, 3, 4, 5);
-
-        random(sections, "Porn", false, 1);
-
-        random(sections, "Junk Food", false, 1, 2, 3, 4, 5);
-
-        random(sections, "Cleaning", false, 4, 7);
-
-        random(sections, "Alcohol", false, 5);
-
 
         random(sections, "Church", true,5, 6);
-        random(sections, "Coffee", false, 6);
 
-        random(sections, "Skydiving", true, 7);
-        random(sections, "Family", true, 7);
-
-        general(sections, 2);
+        Random rand = new Random();
+        general(sections, rand.nextInt(6) + 2);
     }
 
     static void random(Map<String, List<String>> sections, String section, boolean remove, int... days) {
